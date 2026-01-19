@@ -3,6 +3,7 @@
 # MODULE_ID: example_demo
 # MODULE_NAME: 示例模块 (Demo)
 # MODULE_ENTRY: example_demo_menu
+# APP_CATEGORY: 命令行工具
 # APP_AUTHOR: TAV-X Dev
 # APP_PROJECT_URL: https://github.com/Future-404/TAV-X
 # APP_DESC: 这是一个最小化的开发示例，展示了模块的基本结构、元数据格式以及如何调用核心 UI 组件。
